@@ -62,8 +62,8 @@ nav.nav-scrolled{ background: rgba(5,42,59,0.94); box-shadow: 0 10px 30px rgba(5
 .nav-inner{ display:flex; align-items:center; justify-content:space-between; gap: 20px; max-width: 1200px; margin: 0 auto; padding: 10px 32px; }
 .logo-group{ display:flex; align-items:center; gap: 12px; }
 .logo-img{ height: 58px; width: 58px; filter: drop-shadow(0 4px 10px rgba(0,0,0,0.25)); }
-.logo-name{ font-family: var(--font-display); font-weight: 800; font-size: 19px; color: var(--blanco); letter-spacing: -0.4px; line-height: 1; }
-.logo-name span{ color: var(--laguna); }
+.logo-name{ font-family: 'Righteous', var(--font-display); font-weight: 400; font-size: 23px; color: var(--blanco); letter-spacing: .02em; line-height: 1; }
+.logo-name span{ color: var(--sol); }
 
 .nav-links{ display:flex; gap: 6px; font-weight: 600; font-size: 14px; }
 .nav-links a{ color: rgba(255,255,255,0.78); padding: 8px 12px; white-space: nowrap; border-radius: 999px; transition: color .2s ease, background .2s ease; }
@@ -513,8 +513,8 @@ footer{ background: var(--mar-profundo); color: var(--blanco); padding: 72px 0 3
 .footer-grid{ display:grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 40px; padding-bottom: 40px; border-bottom: 1px solid rgba(255,255,255,0.1); margin-bottom: 24px; }
 .footer-brand{ display:flex; align-items:center; gap: 14px; margin-bottom: 16px; }
 .footer-logo-img{ height: 72px; width: 72px; }
-.footer-logo{ font-family: var(--font-display); font-weight: 800; font-size: 24px; letter-spacing: -0.4px; }
-.footer-logo span{ color: var(--laguna); }
+.footer-logo{ font-family: 'Righteous', var(--font-display); font-weight: 400; font-size: 27px; letter-spacing: .02em; }
+.footer-logo span{ color: var(--sol); }
 .footer-about{ font-size: 14.5px; color: rgba(255,255,255,0.65); max-width: 340px; }
 .footer-col-title{ font-size: 12px; font-weight: 700; letter-spacing: 2px; text-transform:uppercase; color: var(--sol); margin-bottom: 16px; }
 .footer-links{ display:flex; flex-direction:column; gap: 10px; font-size: 14.5px; }
@@ -564,6 +564,7 @@ footer{ background: var(--mar-profundo); color: var(--blanco); padding: 72px 0 3
 .contact-modal-close:hover, .activity-modal-close:hover{ background: var(--arena-2); transform: rotate(90deg); }
 .contact-modal-logo{ width: 88px; height: 88px; margin: 0 auto 14px; display:block; }
 .modal-box h2{ font-family: var(--font-display); font-size: 24px; font-weight: 800; letter-spacing: -0.4px; margin-bottom: 6px; }
+.contact-modal-logo + h2{ font-family: 'Righteous', var(--font-display); font-weight: 400; font-size: 28px; letter-spacing: .02em; }
 .modal-box p{ font-size: 16px; font-weight: 600; color: var(--texto); }
 .modal-box small{ display:block; margin: 8px 0 26px; color: var(--texto-suave); font-size: 14px; }
 .btn-wa, .btn-form{
@@ -654,7 +655,7 @@ footer{ background: var(--mar-profundo); color: var(--blanco); padding: 72px 0 3
   .wrap{ padding: 0 18px; }
   .nav-inner{ padding: 8px 18px; }
   .logo-img{ width: 46px; height: 46px; }
-  .logo-name{ font-size: 17px; }
+  .logo-name{ font-size: 20px; }
 
   .section{ padding: 64px 0; }
   .section-head{ margin-bottom: 36px; }

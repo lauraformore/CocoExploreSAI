@@ -52,10 +52,8 @@
       </a>
       <div class="nav-links">
         <a href="#servicios">Servicios</a>
-        <a href="#fotos">Fotos</a>
         <a href="#como-reservar">Cómo reservar</a>
         <a href="#que-hacer">Qué hacer</a>
-        <a href="#alianzas">Alianzas</a>
         <a href="#faq">FAQ</a>
       </div>
       <a href="#contacto" class="nav-cta nav-cta-desktop">Reservar ahora</a>
@@ -68,10 +66,8 @@
 
   <div class="mobile-menu" id="mobileMenu">
     <a href="#servicios">Servicios</a>
-    <a href="#fotos">Fotos</a>
     <a href="#como-reservar">Cómo reservar</a>
     <a href="#que-hacer">Qué hacer</a>
-    <a href="#alianzas">Alianzas</a>
     <a href="#faq">FAQ</a>
     <a href="#contacto" class="mobile-menu-cta">Reservar ahora</a>
   </div>
@@ -111,182 +107,72 @@
     </div>
   </div>
 
-  <!-- Problemas que resolvemos -->
-  <section class="section">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">¿Te suena familiar?</div>
-        <h2 class="section-title">Problemas que resolvemos</h2>
-        <div class="section-sub">Llegar a una isla nueva sin saber cómo moverte, ni por tierra ni por mar, puede arruinar tus vacaciones. Por eso existimos.</div>
-      </div>
-      <div class="problems-grid-v2">
-        <div class="problem-card-v2">
-          <div class="problem-card-v2-icon"><i class="fa-solid fa-taxi"></i></div>
-          <div class="problem-card-v2-title">Depender de taxis</div>
-          <div class="problem-card-v2-desc">Esperar y pagar de más por cada trayecto corto.</div>
-        </div>
-        <div class="problem-card-v2">
-          <div class="problem-card-v2-icon"><i class="fa-solid fa-map"></i></div>
-          <div class="problem-card-v2-title">No conocer la isla</div>
-          <div class="problem-card-v2-desc">Perderte las playas y miradores que no salen en Google.</div>
-        </div>
-        <div class="problem-card-v2">
-          <div class="problem-card-v2-icon"><i class="fa-solid fa-users"></i></div>
-          <div class="problem-card-v2-title">Grupos grandes</div>
-          <div class="problem-card-v2-desc">No caber todos en un solo taxi o mula pequeña.</div>
-        </div>
-        <div class="problem-card-v2">
-          <div class="problem-card-v2-icon"><i class="fa-solid fa-plane"></i></div>
-          <div class="problem-card-v2-title">Llegar cansado</div>
-          <div class="problem-card-v2-desc">Bajarte del avión y no saber cómo llegar al hotel.</div>
-        </div>
-      </div>
-    </div>
-  </section>
-
   <!-- Servicios -->
-  <section class="section section-alt" id="servicios">
+  <section class="section" id="servicios">
     <div class="wrap">
       <div class="section-head">
-        <div class="eyebrow">Nuestros servicios</div>
-        <h2 class="section-title">Elige tu plan ideal</h2>
-        <div class="section-sub">Tierra y mar en un solo lugar: vehículos, embarcaciones y experiencias.</div>
+        <div class="eyebrow">Servicios</div>
+        <h2 class="section-title">Vehículos y salidas al mar</h2>
+        <div class="section-sub">Todo lo que necesitas para moverte por San Andrés, con atención directa de nuestro equipo.</div>
       </div>
-      <div class="bento-wrap">
-        <div class="bento-featured bento-featured-service">
-          <div class="featured-tag">Más popular</div>
-          <div class="bento-featured-icon"><i class="fa-solid fa-golf-ball-tee"></i></div>
-          <div class="bento-featured-title">Renta de Mula</div>
-          <div class="bento-featured-desc">El clásico carrito de golf: la forma más divertida y típica de recorrer San Andrés.</div>
-          <a href="#" onclick="mostrarContacto(); return false;" class="bento-featured-btn">Solicitar información <i class="fa-solid fa-arrow-right"></i></a>
-        </div>
-        <div class="bento-grid bento-grid-services">
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-motorcycle"></i></div>
-            <div>
-              <div class="bento-small-title">Renta de Moto</div>
-              <div class="bento-small-desc">Ágil y económica, para uno o dos.</div>
-            </div>
+
+      <div class="services-grid">
+        <article class="service-card service-card-featured">
+          <div class="service-photo"><img src="data/web/fotos/mula.jpg" alt="Renta de mula frente al mar en San Andrés" loading="lazy"></div>
+          <div class="service-body">
+            <span class="service-tag">Más popular</span>
+            <h3 class="service-title">Renta de Mula</h3>
+            <p class="service-desc">El clásico carrito de golf: la forma más divertida y típica de recorrer San Andrés. Ideal para familias, parejas y grupos.</p>
+            <a href="#" onclick="abrirWhatsApp('Renta de mula'); return false;" class="service-link">Consultar disponibilidad <i class="fa-solid fa-arrow-right"></i></a>
           </div>
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-car"></i></div>
-            <div>
-              <div class="bento-small-title">Renta de Carro</div>
-              <div class="bento-small-desc">Comodidad para grupos y familias.</div>
-            </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-photo"><img src="data/web/fotos/moto.jpg" alt="Motos de alquiler junto a la playa" loading="lazy"></div>
+          <div class="service-body">
+            <h3 class="service-title">Renta de Moto</h3>
+            <p class="service-desc">Ágil y económica, para uno o dos. Descubre playas y miradores a tu ritmo.</p>
+            <a href="#" onclick="abrirWhatsApp('Renta de moto'); return false;" class="service-link">Consultar disponibilidad <i class="fa-solid fa-arrow-right"></i></a>
           </div>
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-ship"></i></div>
-            <div>
-              <div class="bento-small-title">Renta de Lancha</div>
-              <div class="bento-small-desc">Recorre cayos y el mar de siete colores.</div>
-            </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-photo"><img src="data/web/fotos/lancha.jpg" alt="Lancha navegando al atardecer" loading="lazy"></div>
+          <div class="service-body">
+            <h3 class="service-title">Renta de Lancha</h3>
+            <p class="service-desc">Recorre cayos y el mar de siete colores.</p>
+            <a href="#" onclick="abrirWhatsApp('Renta de lancha'); return false;" class="service-link">Consultar disponibilidad <i class="fa-solid fa-arrow-right"></i></a>
           </div>
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-life-ring"></i></div>
-            <div>
-              <div class="bento-small-title">Renta de Pontón</div>
-              <div class="bento-small-desc">Ideal para grupos grandes.</div>
-            </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-photo"><img src="data/web/fotos/poton.jpg" alt="Pontón con techo y asientos sobre el mar" loading="lazy"></div>
+          <div class="service-body">
+            <h3 class="service-title">Renta de Pontón</h3>
+            <p class="service-desc">Ideal para grupos grandes: un día de navegación con espacio para relajarte, nadar y compartir.</p>
+            <a href="#" onclick="abrirWhatsApp('Renta de pontón'); return false;" class="service-link">Consultar disponibilidad <i class="fa-solid fa-arrow-right"></i></a>
           </div>
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-parachute-box"></i></div>
-            <div>
-              <div class="bento-small-title">Parasail</div>
-              <div class="bento-small-desc">Vuela sobre el mar Caribe.</div>
-            </div>
+        </article>
+
+        <article class="service-card">
+          <div class="service-photo"><img src="data/web/fotos/parasail.jpg" alt="Parasail sobre el mar turquesa" loading="lazy"></div>
+          <div class="service-body">
+            <h3 class="service-title">Parasail</h3>
+            <p class="service-desc">Vuela sobre el mar Caribe con una vista panorámica de San Andrés.</p>
+            <a href="#" onclick="abrirWhatsApp('Parasail'); return false;" class="service-link">Consultar disponibilidad <i class="fa-solid fa-arrow-right"></i></a>
           </div>
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-map-location-dot"></i></div>
-            <div>
-              <div class="bento-small-title">Tour Guiado</div>
-              <div class="bento-small-desc">San Luis, Hoyo Soplador, West View.</div>
-            </div>
-          </div>
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-camera-retro"></i></div>
-            <div>
-              <div class="bento-small-title">Fotografía Profesional</div>
-              <div class="bento-small-desc">El recuerdo completo de tu tour.</div>
-            </div>
-          </div>
-          <div class="bento-small bento-small-click" onclick="mostrarContacto()">
-            <div class="bento-small-icon"><i class="fa-solid fa-plane-departure"></i></div>
-            <div>
-              <div class="bento-small-title">Traslado Aeropuerto</div>
-              <div class="bento-small-desc">Te llevamos directo a tu hotel.</div>
-            </div>
-          </div>
+        </article>
+      </div>
+
+      <div class="extras">
+        <div class="extras-title">También organizamos</div>
+        <div class="extras-list">
+          <a href="#" onclick="abrirWhatsApp('Renta de carro'); return false;" class="extra"><i class="fa-solid fa-car"></i> Renta de Carro</a>
+          <a href="#" onclick="abrirWhatsApp('Tour guiado'); return false;" class="extra"><i class="fa-solid fa-map-location-dot"></i> Tour Guiado</a>
+          <a href="#" onclick="abrirWhatsApp('Fotografía profesional'); return false;" class="extra"><i class="fa-solid fa-camera-retro"></i> Fotografía Profesional</a>
+          <a href="#" onclick="abrirWhatsApp('Traslado aeropuerto'); return false;" class="extra"><i class="fa-solid fa-plane-departure"></i> Traslado Aeropuerto</a>
         </div>
       </div>
-    </div>
-  </section>
-
-  <!-- Galería -->
-  <section class="section" id="fotos">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Galería</div>
-        <h2 class="section-title">Descúbrelos en fotos</h2>
-        <div class="section-sub">Desliza para conocer cada vehículo y experiencia disponible.</div>
-      </div>
-      <div class="gallery-carousel">
-        <button class="gallery-arrow" id="galArrowLeft" aria-label="Anterior"><i class="fa-solid fa-chevron-left"></i></button>
-        <div class="gallery-viewport">
-          <div class="gallery-track" id="galTrack">
-
-            <div class="gallery-card">
-              <div class="gallery-visual"><img src="data/Galeria/Mula.png" alt="Renta de mula" loading="lazy"></div>
-              <div class="gallery-body">
-                <div class="gallery-title">Renta de mula</div>
-                <div class="gallery-desc">Recorre San Andrés a tu ritmo en el tradicional carrito de golf. Ideal para familias, parejas y grupos que buscan comodidad y diversión.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div class="gallery-visual"><img src="data/Galeria/Lancha.png" alt="Lancha y parasail" loading="lazy"></div>
-              <div class="gallery-body">
-                <div class="gallery-title">Lancha y parasail</div>
-                <div class="gallery-desc">Navega por el mar de los siete colores y vive la emoción de volar sobre el Caribe.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div class="gallery-visual"><img src="data/Galeria/Moto.png" alt="Renta de motos" loading="lazy"></div>
-              <div class="gallery-body">
-                <div class="gallery-title">Renta de motos</div>
-                <div class="gallery-desc">Muévete con total libertad y descubre playas, miradores y rincones únicos de la isla de forma rápida y económica.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div class="gallery-visual"><img src="data/Galeria/Poton.png" alt="Renta de pontón" loading="lazy"></div>
-              <div class="gallery-body">
-                <div class="gallery-title">Renta de pontón</div>
-                <div class="gallery-desc">La mejor opción para grupos y familias. Un día de navegación con espacio para relajarte, nadar y compartir.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div class="gallery-visual"><img src="data/Galeria/Mula2.png" alt="Explora la isla" loading="lazy"></div>
-              <div class="gallery-body">
-                <div class="gallery-title">Explora la isla</div>
-                <div class="gallery-desc">Conduce alrededor de toda la isla, visita San Luis, el Hoyo Soplador y West View, y disfruta cada parada a tu ritmo.</div>
-              </div>
-            </div>
-
-            <div class="gallery-card">
-              <div class="gallery-visual"><img src="data/Galeria/parasail.png" alt="Parasail" loading="lazy"></div>
-              <div class="gallery-body">
-                <div class="gallery-title">Parasail</div>
-                <div class="gallery-desc">Eleva tu aventura hasta 100 metros de altura con una vista panorámica del mar Caribe y San Andrés.</div>
-              </div>
-            </div>
-          </div>
-        </div>
-        <button class="gallery-arrow" id="galArrowRight" aria-label="Siguiente"><i class="fa-solid fa-chevron-right"></i></button>
-      </div>
-      <div class="gallery-dots" id="galDots"></div>
     </div>
   </section>
 
@@ -329,25 +215,6 @@
       <div class="activity-grid" id="activityGrid"></div>
       <div class="load-more-wrap">
         <button id="loadMoreBtn" class="load-more-btn">Cargar más actividades <i class="fa-solid fa-chevron-down"></i></button>
-      </div>
-    </div>
-  </section>
-
-  <!-- Alianzas -->
-  <section class="section section-tight" id="alianzas">
-    <div class="wrap">
-      <div class="section-head">
-        <div class="eyebrow">Con quién trabajamos</div>
-        <h2 class="section-title">Alianzas en la isla</h2>
-        <div class="section-sub">Trabajamos de la mano con negocios locales para que tu viaje salga redondo.</div>
-      </div>
-      <div class="partners-row">
-        <a class="partner-chip"><i class="fa-solid fa-hotel"></i> Hoteles del centro</a>
-        <a class="partner-chip"><i class="fa-solid fa-mask"></i> Centros de buceo</a>
-        <a class="partner-chip"><i class="fa-solid fa-sailboat"></i> Operadores de lancha</a>
-        <a class="partner-chip"><i class="fa-solid fa-parachute-box"></i> Parasail</a>
-        <a class="partner-chip"><i class="fa-solid fa-camera"></i> Fotografía profesional</a>
-        <a class="partner-chip"><i class="fa-solid fa-suitcase-rolling"></i> Agencias de viaje</a>
       </div>
     </div>
   </section>
@@ -466,10 +333,8 @@
           <div class="footer-col-title">Navegación</div>
           <div class="footer-links">
             <a href="#servicios">Servicios</a>
-            <a href="#fotos">Fotos</a>
             <a href="#como-reservar">Cómo reservar</a>
             <a href="#que-hacer">Qué hacer</a>
-            <a href="#alianzas">Alianzas</a>
             <a href="#faq">FAQ</a>
           </div>
         </div>

@@ -66,14 +66,14 @@ function cerrarModal(){
     document.getElementById("contactModal").style.display = "none";
 }
 
-function abrirWhatsApp() {
+function abrirWhatsApp(servicio) {
 
     const telefono = "573005940627";
 
     const mensaje =
 `¡Hola! Vengo de parte de la página web de Rivera Explore SAI.
 
-Me gustaría recibir más información sobre sus servicios y conocer la disponibilidad.
+${servicio ? `Me interesa: *${servicio}*. Me gustaría conocer la disponibilidad.` : "Me gustaría recibir más información sobre sus servicios y conocer la disponibilidad."}
 
 ¡Muchas gracias!
 
@@ -145,62 +145,62 @@ function toggleFaq(btn){
 
 const activityData = [
    {
-    img: 'data/Descubre/NadaMantaraya.png',
+    img: 'data/web/descubre/NadaMantaraya.jpg',
     title: 'Nadar entre rayas',
     desc: 'Vive una experiencia inolvidable nadando junto a mantarrayas en aguas cristalinas del mar de los siete colores. Una actividad segura y perfecta para conectar con la vida marina del Caribe.'
 },
 {
-    img: 'data/Descubre/Mar7Colores.jpg',
+    img: 'data/web/descubre/Mar7Colores.jpg',
     title: 'Mar de los siete colores',
     desc: 'Descubre el famoso mar Caribe de San Andrés, reconocido por sus impresionantes tonalidades de azul y turquesa que cambian con la profundidad y la luz del sol.'
 },
 {
-    img: 'data/Descubre/JardinBotanico.png',
+    img: 'data/web/descubre/JardinBotanico.jpg',
     title: 'Jardín Botánico',
     desc: 'Recorre senderos rodeados de vegetación nativa y conoce la biodiversidad de San Andrés mientras disfrutas de vistas panorámicas y aprendes sobre la flora de la isla.'
 },
 {
-    img: 'data/Descubre/cayocangrejo.png',
+    img: 'data/web/descubre/cayocangrejo.jpg',
     title: 'Cayo Cangrejo',
     desc: 'Las deliciosas empanadas de cangrejo que se venden en Cayo Cangrejo son razón suficiente para llegar a este lugar de Providencia, donde también podrás rodear el islote nadando y disfrutar panorámicas inolvidables del Caribe.'
 },
 {
-    img: 'data/Descubre/bahia_manzanillo.png',
+    img: 'data/web/descubre/bahia_manzanillo.jpg',
     title: 'Bahía de Manzanillo',
     desc: 'Una playa tranquila de aguas poco profundas, perfecta para descansar en familia, disfrutar del paisaje y relajarte lejos de las zonas más concurridas.'
 },
 {
-    img: 'data/Descubre/laguna-big-pond.png',
+    img: 'data/web/descubre/laguna-big-pond.jpg',
     title: 'Laguna Big Pond',
     desc: 'Explora esta reserva natural rodeada de vegetación donde podrás observar caimanes, aves y otras especies propias del ecosistema de San Andrés.'
 },
 {
-    img: 'data/Descubre/OldPointMangrove.png',
+    img: 'data/web/descubre/OldPointMangrove.jpg',
     title: 'Parque Regional de Manglar Old Point',
     desc: 'Recorre los manglares en kayak o lancha y descubre uno de los ecosistemas más importantes del archipiélago, hogar de aves, peces y especies nativas.'
 },
 {
-    img: 'data/Descubre/old-providence.png',
+    img: 'data/web/descubre/old-providence.jpg',
     title: 'Parque Nacional Natural Old Providence',
     desc: 'Conoce una de las áreas protegidas más importantes del Caribe colombiano, donde se conservan arrecifes, bosques y una extraordinaria biodiversidad.'
 },
 {
-    img: 'data/Descubre/Playa-de-San-Luis-San-Andres-Colombia.png',
+    img: 'data/web/descubre/Playa-de-San-Luis-San-Andres-Colombia.jpg',
     title: 'Playas de San Luis',
     desc: 'Relájate en playas de arena blanca y mar tranquilo, ideales para nadar, descansar y disfrutar de un ambiente mucho más calmado que el centro de la isla.'
 },
 {
-    img: 'data/Descubre/IglesiaLALOMA.png',
+    img: 'data/web/descubre/IglesiaLALOMA.jpg',
     title: 'Iglesia Bautista La Loma',
     desc: 'Visita la iglesia más antigua de San Andrés y disfruta de uno de los mejores miradores naturales, desde donde podrás apreciar gran parte de la isla.'
 },
 {
-    img: 'data/Descubre/GREENMOONFESTIVAL.png',
+    img: 'data/web/descubre/GREENMOONFESTIVAL.jpg',
     title: 'Festival Green Moon',
     desc: 'Vive el evento cultural más importante del archipiélago, una celebración llena de música caribeña, gastronomía, danza y tradiciones del pueblo raizal.'
 },
 {
-    img: 'data/Descubre/BahiaSuroeste.png',
+    img: 'data/web/descubre/BahiaSuroeste.jpg',
     title: 'Bahía del Suroeste',
     desc: 'Uno de los lugares favoritos para contemplar el atardecer mientras disfrutas de la tranquilidad y las impresionantes vistas del mar Caribe.'
 },
@@ -210,12 +210,12 @@ const activityData = [
     desc: 'Un icónico puente de madera ideal para caminar, tomar fotografías y contemplar el paisaje del mar de los siete colores en cualquier momento del día.'
 },
 {
-    img: 'data/Descubre/CayoBolivar.png',
+    img: 'data/web/descubre/CayoBolivar.jpg',
     title: 'Cayo Bolívar',
     desc: 'Un pequeño paraíso rodeado por aguas completamente cristalinas, perfecto para excursiones en lancha, snorkel y disfrutar de playas prácticamente vírgenes.'
 },
 {
-    img: 'data/Descubre/PlayasProvidencia.png',
+    img: 'data/web/descubre/PlayasProvidencia.jpg',
     title: 'Playas de Providencia',
     desc: 'Disfruta de playas de arena blanca y aguas turquesas en un entorno mucho más tranquilo, ideal para quienes buscan naturaleza y descanso.'
 },
@@ -230,32 +230,32 @@ const activityData = [
     desc: 'Recorre la isla en velero o catamarán mientras disfrutas de las increíbles tonalidades del Caribe y de paisajes inolvidables.'
 },
 {
-    img: 'data/Descubre/Buceo.png',
+    img: 'data/web/descubre/Buceo.jpg',
     title: 'Buceo en San Andrés',
     desc: 'Explora arrecifes de coral, peces tropicales y barcos hundidos en uno de los destinos de buceo más reconocidos del Caribe colombiano.'
 },
 {
-    img: 'data/Descubre/BuceoProvidencia.png',
+    img: 'data/web/descubre/BuceoProvidencia.jpg',
     title: 'Buceo en Providencia',
     desc: 'Descubre arrecifes coralinos prácticamente intactos y una gran diversidad de especies marinas en aguas de excelente visibilidad.'
 },
 {
-    img: 'data/Descubre/Posadanativa.png',
+    img: 'data/web/descubre/Posadanativa.jpg',
     title: 'Posadas Nativas',
     desc: 'Hospédate con familias locales y vive una experiencia auténtica, conociendo de cerca la cultura, gastronomía y hospitalidad raizal.'
 },
 {
-    img: 'data/Descubre/BanderaAzul.png',
+    img: 'data/web/descubre/BanderaAzul.jpg',
     title: 'Playas Bandera Azul',
     desc: 'Disfruta playas reconocidas internacionalmente por su excelente calidad ambiental, limpieza, seguridad y compromiso con la sostenibilidad.'
 },
 {
-    img: 'data/Descubre/Parasail.png',
+    img: 'data/web/descubre/Parasail.jpg',
     title: 'Parasail',
     desc: 'Vuela sobre el mar de los siete colores y disfruta de una vista panorámica única de San Andrés en una experiencia llena de adrenalina.'
 },
 {
-    img: 'data/Descubre/Snorkel.png',
+    img: 'data/web/descubre/Snorkel.jpg',
     title: 'Snorkel',
     desc: 'Nada entre peces tropicales y arrecifes de coral en aguas poco profundas, una actividad perfecta para todas las edades.'
 },
@@ -265,32 +265,32 @@ const activityData = [
     desc: 'Uno de los lugares más populares para nadar, hacer snorkel y lanzarse al mar desde plataformas naturales rodeadas de aguas cristalinas.'
 },
 {
-    img: 'data/Descubre/LaPiscinita.png',
+    img: 'data/web/descubre/LaPiscinita.jpg',
     title: 'La Piscinita',
     desc: 'Una piscina natural famosa por la transparencia del agua y la gran cantidad de peces de colores que pueden observarse muy cerca de la costa.'
 },
 {
-    img: 'data/Descubre/hoyo-soplador.png',
+    img: 'data/web/descubre/hoyo-soplador.jpg',
     title: 'Hoyo Soplador',
     desc: 'Contempla este fenómeno natural donde el mar expulsa chorros de agua a presión entre las rocas cuando las olas golpean con fuerza.'
 },
 {
-    img: 'data/Descubre/rocky.png',
+    img: 'data/web/descubre/rocky.jpg',
     title: 'Rocky Cay',
     desc: 'Camina sobre el mar hasta este pequeño islote y visita el famoso barco encallado, uno de los paisajes más fotografiados de San Andrés.'
 },
 {
-    img: 'data/Descubre/Tour.png',
+    img: 'data/web/descubre/Tour.jpg',
     title: 'Tour Bahía',
     desc: 'Disfruta un recorrido en lancha por los principales cayos y playas de San Andrés mientras conoces los lugares más emblemáticos de la isla.'
 },
 {
-    img: 'data/Descubre/PaddleBoard.png',
+    img: 'data/web/descubre/PaddleBoard.jpg',
     title: 'Paddle Board',
     desc: 'Deslízate sobre las tranquilas aguas del Caribe practicando paddle board, una actividad ideal para disfrutar del paisaje y el mar.'
 },
 {
-    img: 'data/Descubre/PescaDeportiva.png',
+    img: 'data/web/descubre/PescaDeportiva.jpg',
     title: 'Pesca Deportiva',
     desc: 'Vive la emoción de pescar en aguas profundas del Caribe colombiano acompañado por guías expertos y embarcaciones completamente equipadas.'
 }
@@ -466,7 +466,7 @@ function observeReveal(){
 
 function initRevealTargets(){
     document.querySelectorAll('.section-head').forEach(el => el.classList.add('reveal'));
-    document.querySelectorAll('.problems-grid-v2, .bento-wrap, .gallery-carousel, .steps-row, .activity-grid, .partners-row, .faq-list, .contact-section')
+    document.querySelectorAll('.services-grid, .extras, .steps-row, .activity-grid, .partners-row, .faq-list, .contact-section')
         .forEach(el => el.classList.add('reveal-stagger'));
     observeReveal();
 }

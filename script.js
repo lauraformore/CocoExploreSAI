@@ -9,36 +9,23 @@ try {
     const code = data.current.weather_code;
 
     const conditions = {
-    0: ['Cielo despejado', '☀️'], 1: ['Mayormente despejado', '🌤️'], 2: ['Parcialmente nublado', '⛅'],
-    3: ['Nublado', '☁️'], 45: ['Neblina', '🌫️'], 48: ['Neblina', '🌫️'],
-    51: ['Llovizna ligera', '🌦️'], 53: ['Llovizna', '🌦️'], 55: ['Llovizna intensa', '🌧️'],
-    61: ['Lluvia ligera', '🌦️'], 63: ['Lluvia', '🌧️'], 65: ['Lluvia intensa', '🌧️'],
-    80: ['Chubascos', '🌦️'], 81: ['Chubascos', '🌧️'], 82: ['Chubascos fuertes', '⛈️'],
-    95: ['Tormenta', '⛈️']
+    0: ['Cielo despejado', 'sun'], 1: ['Mayormente despejado', 'cloud-sun'], 2: ['Parcialmente nublado', 'cloud-sun'],
+    3: ['Nublado', 'cloud'], 45: ['Neblina', 'smog'], 48: ['Neblina', 'smog'],
+    51: ['Llovizna ligera', 'cloud-sun-rain'], 53: ['Llovizna', 'cloud-sun-rain'], 55: ['Llovizna intensa', 'cloud-rain'],
+    61: ['Lluvia ligera', 'cloud-sun-rain'], 63: ['Lluvia', 'cloud-rain'], 65: ['Lluvia intensa', 'cloud-showers-heavy'],
+    80: ['Chubascos', 'cloud-sun-rain'], 81: ['Chubascos', 'cloud-rain'], 82: ['Chubascos fuertes', 'cloud-bolt'],
+    95: ['Tormenta', 'cloud-bolt']
     };
-    const [desc, emoji] = conditions[code] || ['Clima tropical', '🌤️'];
+    const [desc, icon] = conditions[code] || ['Clima tropical', 'cloud-sun'];
 
     document.getElementById('weather-text').textContent = `San Andrés ahora: ${temp}°C, ${desc}`;
-    document.querySelector('.weather-emoji').textContent = emoji;
+    document.querySelector('.weather-emoji').innerHTML = `<i class="fa-solid fa-${icon}"></i>`;
 
     const ctas = temp >= 26
-    ? ['¡Ideal para la playa y el parasail! 🪂', '¡Perfecto para un paseo en lancha! 🚤']
-    : ['¡Buen momento para recorrer la isla en mula! ⛳', '¡Aprovecha y explora San Andrés! 🏝️'];
+    ? ['Ideal para la playa y el parasail', 'Perfecto para un paseo en lancha']
+    : ['Buen momento para recorrer la isla en mula', 'Aprovecha y explora San Andrés'];
     document.getElementById('weather-cta').textContent = ctas[Math.floor(Math.random() * ctas.length)];
 
-    // Degradado de la barra según la temperatura
-    const bar = document.getElementById('weather-bar');
-    let gradient;
-    if (temp < 24) {
-        gradient = 'linear-gradient(90deg, #0B4C6E, #2E8FA8 55%, #7FD8E0 130%)'; // fresco — azules fríos
-    } else if (temp < 28) {
-        gradient = 'linear-gradient(90deg, #1F6B4A, #4FAE6D 55%, #C9E36B 130%)'; // agradable — verdes
-    } else if (temp < 32) {
-        gradient = 'linear-gradient(90deg, #C77B1F, #E8A93B 55%, #F2C94C 130%)'; // caluroso — dorados cálidos
-    } else {
-        gradient = 'linear-gradient(90deg, #B3301A, #E8562F 55%, #FF8A3D 130%)'; // muy caluroso — rojo-naranja intenso
-    }
-    bar.style.background = gradient;
     
 } catch (e) {
     document.getElementById('weather-text').textContent = 'San Andrés, Isla · Clima tropical todo el año';
@@ -55,7 +42,7 @@ try {
     const data = await res.json();
     const total = (data && typeof data.value === 'number') ? data.value : 0;
     document.getElementById('tourist-count').textContent = (BASE_COUNT + total) + '+';
-} catch (e) { /* si falla, se queda el número base */ }
+} catch (e) {}
 })();
 
 document.querySelectorAll('.wa-reserve-btn').forEach(btn => {
@@ -84,7 +71,7 @@ function abrirWhatsApp() {
     const telefono = "573005940627";
 
     const mensaje =
-`¡Hola! Vengo de parte de la página web de Coco Explore SAI.
+`¡Hola! Vengo de parte de la página web de Rivera Explore SAI.
 
 Me gustaría recibir más información sobre sus servicios y conocer la disponibilidad.
 
@@ -114,7 +101,7 @@ function toggleFaq(btn){
     if (!wasOpen) item.classList.add('open');
 }
 
-/* ===== GALERIA / FOTOS: slider de una imagen a la vez con flechas, puntos y autoplay ===== */
+/* Galería */
 (() => {
     const track = document.getElementById('galTrack');
     if (!track) return;
@@ -379,19 +366,16 @@ function cerrarActividad(){
     document.getElementById('activityModal').style.display = 'none';
 }
 
-/* ============================================================
-   MENÚ 
-   ============================================================ */
+/* Navegación: se oculta al bajar y reaparece al subir */
 (() => {
     const nav = document.querySelector('nav');
     if (!nav) return;
     let lastScroll = window.scrollY;
     let ticking = false;
-    const HIDE_AFTER = 80; // px antes de empezar a ocultar (evita parpadeo cerca del tope)
+    const HIDE_AFTER = 80;
 
     function onScroll(){
         const current = window.scrollY;
-        // Un pequeño detalle extra: sombra cuando ya no estamos arriba del todo
         nav.classList.toggle('nav-scrolled', current > 12);
 
         if (current > lastScroll && current > HIDE_AFTER) {
@@ -411,9 +395,7 @@ function cerrarActividad(){
     });
 })();
 
-/* ============================================================
-   MENÚ HAMBURGUESA
-   ============================================================ */
+/* Menú móvil */
 (() => {
     const burger = document.getElementById('navBurger');
     const menu = document.getElementById('mobileMenu');
@@ -446,9 +428,7 @@ function cerrarActividad(){
     });
 })();
 
-/* ============================================================
-   CERRAR MODALES
-   ============================================================ */
+/* Modales */
 (() => {
     function closeAnyOpenModal(){
         document.querySelectorAll('.modal').forEach(m => {
@@ -458,7 +438,6 @@ function cerrarActividad(){
 
     document.querySelectorAll('.modal').forEach(modal => {
         modal.addEventListener('click', (e) => {
-            // Si el clic fue directamente sobre el fondo oscuro (no sobre la tarjeta interna), cierra
             if (e.target === modal) modal.style.display = 'none';
         });
     });
@@ -468,9 +447,7 @@ function cerrarActividad(){
     });
 })();
 
-/* ============================================================
-   ANIMACIONES DE ENTRADA AL HACER SCROLL
-   ============================================================ */
+/* Animaciones al hacer scroll */
 function observeReveal(){
     if (!revealObserver) {
         revealObserver = new IntersectionObserver((entries) => {
@@ -488,7 +465,6 @@ function observeReveal(){
 }
 
 function initRevealTargets(){
-    // Marca automáticamente las secciones y grids principales para animarlos al entrar en pantalla
     document.querySelectorAll('.section-head').forEach(el => el.classList.add('reveal'));
     document.querySelectorAll('.problems-grid-v2, .bento-wrap, .gallery-carousel, .steps-row, .activity-grid, .partners-row, .faq-list, .contact-section')
         .forEach(el => el.classList.add('reveal-stagger'));
@@ -498,17 +474,17 @@ function initRevealTargets(){
 document.addEventListener('DOMContentLoaded', initRevealTargets);
 if (document.readyState !== 'loading') initRevealTargets();
 
-/* ===== CONTADOR ANIMADO DE LOS NÚMEROS DEL HERO ===== */
+/* Contador de estadísticas */
 function animateStat(el){
     const target = parseFloat(el.dataset.target);
     const decimals = parseInt(el.dataset.decimals || '0', 10);
     const suffix = el.dataset.suffix || '';
-    const duration = 4500;
+    const duration = 2200;
     const start = performance.now();
 
     function step(now){
         const progress = Math.min((now - start) / duration, 1);
-        const eased = 1 - Math.pow(1 - progress, 3); // ease-out, empieza rápido y frena al final
+        const eased = 1 - Math.pow(1 - progress, 3);
         const value = target * eased;
         el.textContent = value.toFixed(decimals) + suffix;
         if (progress < 1) requestAnimationFrame(step);
